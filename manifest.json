@@ -1,0 +1,23 @@
+
+{
+  "name": "Küçük Bir Sır",
+  "short_name": "Küçük Bir Sır",
+  "start_url": "/dgmgnu/",
+  "scope": "/dgmgnu/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "icons": [
+    {
+      "src": "/dgmgnu/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/dgmgnu/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
